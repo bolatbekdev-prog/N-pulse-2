@@ -1,0 +1,145 @@
+// ============================================================
+//  N-pulse — Ma'lumotlar bazasi sxemasi (Prisma + PostgreSQL)
+// ============================================================
+//  "Yagona Abonement (Kiber-limit)" tizimining DB mantig'i.
+//
+//  KALIT G'OYA — ikki qatlamli yondashuv:
+//   1) User.limit        -> joriy balans (tez o'qish uchun "snapshot").
+//   2) LedgerEntry        -> har bir o'zgarish tarixi (audit trail).
+//
+//  Nega ikkalasi ham kerak?
+//   - User.limit har safar barcha tranzaksiyalarni qo'shmasdan,
+//     bir o'qishda balansni ko'rsatadi (UI tezligi uchun).
+//   - LedgerEntry esa "kim, qachon, qancha, qaysi klubda" degan
+//     to'liq tarixni saqlaydi. Balansni har doim ledger'dan qayta
+//     hisoblab tekshirish mumkin (ma'lumot yaxlitligi).
+//
+//  Chegirilish HAR DOIM bitta tranzaksiya (transaction) ichida:
+//     a) limit yetarliligini tekshir,
+//     b) User.limit -= cost,
+//     c) DEBIT turidagi LedgerEntry yarat,
+//     d) Booking yarat.
+//  Bu — "race condition"larning oldini oladi (ikki bron bir vaqtda).
+// ============================================================
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  GAMER
+  CLUB_OWNER
+}
+
+enum DeviceKind {
+  PC
+  PS
+}
+
+enum BookingStatus {
+  PENDING
+  ACTIVE
+  FINISHED
+  CANCELLED
+}
+
+// Ledger yozuv turi: TOPUP = hisob to'ldirish (+), DEBIT = o'yin uchun chegirish (-)
+enum LedgerType {
+  TOPUP
+  DEBIT
+  REFUND
+}
+
+model User {
+  id        String   @id @default(cuid())
+  cyberId   String   @unique // Noyob "Cyber ID", masalan "NP-7K42Q"
+  firstName String
+  lastName  String
+  phone     String   @unique
+  role      Role     @default(GAMER)
+
+  // --- KIBER-LIMIT (yagona abonement balansi), so'mda (butun son) ---
+  // Pulni doim butun son (tiyinsiz so'm) sifatida saqlaymiz — float xatolarisiz.
+  limit     Int      @default(0)
+
+  kills     Int      @default(0)
+
+  bookings  Booking[]
+  ledger    LedgerEntry[]
+  ownedClub Club?     @relation("ClubOwner")
+
+  createdAt DateTime @default(now())
+
+  @@index([cyberId])
+}
+
+model Club {
+  id           String     @id @default(cuid())
+  name         String
+  address      String
+  lat          Float
+  lng          Float
+  deviceKind   DeviceKind @default(PC)
+  specs        String
+  pricePerHour Int // soatbay narx (so'm). Chegirish shu narx asosida
+  totalSeats   Int
+  freeSeats    Int        @default(0) // real vaqtda yangilanadi
+  rating       Float      @default(0)
+  image        String?
+
+  ownerId      String     @unique
+  owner        User       @relation("ClubOwner", fields: [ownerId], references: [id])
+
+  bookings     Booking[]
+  ledger       LedgerEntry[]
+
+  createdAt    DateTime   @default(now())
+
+  @@index([lat, lng])
+}
+
+model Booking {
+  id        String        @id @default(cuid())
+  hours     Int
+  cost      Int // bron ochilganda limitdan ushlangan summa
+  status    BookingStatus @default(PENDING)
+
+  userId    String
+  user      User          @relation(fields: [userId], references: [id])
+  clubId    String
+  club      Club          @relation(fields: [clubId], references: [id])
+
+  // Bron bilan bog'liq ledger yozuvi (DEBIT)
+  ledger    LedgerEntry?
+
+  createdAt DateTime      @default(now())
+
+  @@index([userId])
+  @@index([clubId])
+}
+
+// Har bir balans o'zgarishi shu yerda — "token" tarixi
+model LedgerEntry {
+  id        String     @id @default(cuid())
+  type      LedgerType
+  amount    Int // musbat = kirim, manfiy = chiqim
+  balance   Int // shu amaldan keyingi yangi balans (tekshirish uchun)
+
+  userId    String
+  user      User       @relation(fields: [userId], references: [id])
+
+  clubId    String?
+  club      Club?      @relation(fields: [clubId], references: [id])
+
+  bookingId String?    @unique
+  booking   Booking?   @relation(fields: [bookingId], references: [id])
+
+  createdAt DateTime   @default(now())
+
+  @@index([userId, createdAt])
+}

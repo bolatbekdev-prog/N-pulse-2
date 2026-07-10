@@ -1,0 +1,266 @@
+[
+    {
+        "id": 1,
+        "name": "Magnum",
+        "latitude": 42.4505728,
+        "longitude": 59.6235511,
+        "phone_number": "+998913878887",
+        "url": "https://www.google.com/maps/place/%D0%98%D0%B3%D1%80%D0%BE%D0%B2%D0%BE%D0%B9+%D0%BA%D0%BB%D1%83%D0%B1+Magnum/@42.4505728,59.6235511,161m/data=!3m1!1e3!4m6!3m5!1s0x41dd9bdb671b0605:0xf53b58051d4695f5!8m2!3d42.4505707!4d59.6239592!16s%2Fg%2F11p06fwscv!5m1!1e4?entry=tts&g_ep=EgoyMDI1MDgxMy4wIPu8ASoASAFQAw%3D%3D&skid=4755962c-9dc2-4bf3-bb68-6fe8131b304e"
+    },
+    {
+        "id": 2,
+        "name": "GameClub Zeus",
+        "latitude": 42.4438334,
+        "longitude": 59.6368718,
+        "phone_number": "+998901124488",
+        "url": "https://www.google.com/maps/place/GameClub+Zeus/@42.4438334,59.6368718,568m/data=!3m1!1e3!4m6!3m5!1s0x41dd91cd7ce6fd03:0x716ed6a30b4580f1!8m2!3d42.4451909!4d59.639656!16s%2Fg%2F11lhhl20sm!5m1!1e4?entry=tts&g_ep=EgoyMDI1MDgxMy4wIPu8ASoASAFQAw%3D%3D&skid=29dae422-fb40-45ff-9ec1-8c8378abf1fe"
+    },
+    {
+        "id": 3,
+        "name": "NAVI GAME CLUB",
+        "latitude": 42.4482788,
+        "longitude": 59.6148302,
+        "phone_number": "+998912737333",
+        "url": "https://www.google.com/maps/place/NAVI+GAME+CLUB/@42.4482788,59.6148302,752m/data=!3m1!1e3!4m6!3m5!1s0x41dd9b5a40dc8d01:0x96caec8c2675c2d8!8m2!3d42.449839!4d59.6156489!16s%2Fg%2F11t9wy6xsg!5m1!1e4?entry=tts&g_ep=EgoyMDI1MDgxMy4wIPu8ASoASAFQAw%3D%3D&skid=7b1ff259-85dc-494f-a2ed-4ea208c06aa0"
+    },
+    {
+        "id": 4,
+        "name": "22 game club",
+        "latitude": 42.4493301,
+        "longitude": 59.6245111,
+        "phone_number": "+998903848080",
+        "url": "https://www.google.com/maps/place/%22MAJOR%22+game+club/@42.4493301,59.6245111,161m/data=!3m1!1e3!4m6!3m5!1s0x41dd9ba1250b59ab:0xeab87e21813b2913!8m2!3d42.4493037!4d59.6251627!16s%2Fg%2F11sqtq77ft!5m1!1e4?entry=tts&g_ep=EgoyMDI1MDgxMy4wIPu8ASoASAFQAw%3D%3D&skid=a0fad00e-9f23-4c98-a49f-025670fac4c0"
+    },
+    {
+        "id": 5,
+        "name": "Компьютерный Клуб АДМИРАЛ",
+        "latitude": 42.4513891,
+        "longitude": 59.636999,
+        "phone_number": "none",
+        "url": "https://www.google.com/maps/place/%D0%9A%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D0%9A%D0%BB%D1%83%D0%B1+%D0%90%D0%94%D0%9C%D0%98%D0%A0%D0%90%D0%9B/@42.4513891,59.636999,15z/data=!4m6!3m5!1s0x41dd9a7429d0428d:0x397839211a1638b8!8m2!3d42.4513891!4d59.636999!16s%2Fg%2F11fy4p29pd?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=6eed328e-87ab-4212-a14e-b94733aeda8c"
+    },
+    {
+        "id": 6,
+        "name": "GAME CLUB SNIPER",
+        "latitude": 42.4494536,
+        "longitude": 59.6360207,
+        "phone_number": "+998612231219",
+        "url": "https://www.google.com/maps/place/GAME+CLUB+SNIPER/@42.4494536,59.6360207,15z/data=!4m6!3m5!1s0x41dd9ba7e0d048b9:0x9f45d3178d4084be!8m2!3d42.4494536!4d59.6360207!16s%2Fg%2F11r129x5t9?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=51f33fae-e10d-44c5-a535-413733f7a909"
+    },
+    {
+        "id": 7,
+        "name": "Space:X community",
+        "latitude": 42.4423996,
+        "longitude": 59.63314,
+        "phone_number": "+998906609006",
+        "url": "https://www.google.com/maps/place/Space:X+community/@42.4423996,59.63314,321m/data=!3m1!1e3!4m6!3m5!1s0x41dd9146e5d25af9:0xbe3a045455027545!8m2!3d42.4423995!4d59.6342343!16s%2Fg%2F11tn0wkkdg!5m1!1e4?entry=tts&g_ep=EgoyMDI1MDgxMy4wIPu8ASoASAFQAw%3D%3D&skid=a119d3df-7fb1-40d4-9670-a9165a643fa5"
+    },
+    {
+        "id": 8,
+        "name": "Game club LION",
+        "latitude": 42.4432283,
+        "longitude": 59.6422762,
+        "phone_number": "+998913785055",
+        "url": "https://www.google.com/maps/place/Game+club+LION/@42.4432283,59.6422762,1099m/data=!3m1!1e3!4m6!3m5!1s0x41dd91df8e16dd37:0x5065b23f02082905!8m2!3d42.4436554!4d59.648142!16s%2Fg%2F11h_8psdkc!5m1!1e4?entry=tts&g_ep=EgoyMDI1MDgxMy4wIPu8ASoASAFQAw%3D%3D&skid=09c436f0-f573-48a2-95f3-6d2d400a1708"
+    },
+    {
+        "id": 9,
+        "name": "Life Game",
+        "latitude": 42.4724574,
+        "longitude": 59.6097282,
+        "phone_number": "+998973488585",
+        "url": "https://www.google.com/maps/place/Life+Game/@42.4724574,59.6097282,15z/data=!4m6!3m5!1s0x41dd9b67fd11f539:0x5e15d1e482b7420d!8m2!3d42.4724574!4d59.6097282!16s%2Fg%2F11nxs4b44p?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=6b698461-e632-4b12-94c1-387d14df1551"
+    },
+    {
+        "id": 10,
+        "name": "Maximus",
+        "latitude": 42.4441243,
+        "longitude": 59.6256748,
+        "phone_number": "+998907278855",
+        "url": "https://www.google.com/maps/place/Maximus/@42.4441243,59.6256748,643m/data=!3m1!1e3!4m6!3m5!1s0x41dd91005ee600bf:0x817fcd337a21abf7!8m2!3d42.4441022!4d59.6262347!16s%2Fg%2F11svgj4xhm!5m1!1e4?entry=tts&g_ep=EgoyMDI1MDgxMy4wIPu8ASoASAFQAw%3D%3D&skid=73d3cb6c-0acd-4750-a0e1-6355e7d17a4c"
+    },
+    {
+        "id": 11,
+        "name": "GameClub Zeus",
+        "latitude": 42.4451909,
+        "longitude": 59.639656,
+        "phone_number": "+998901124488",
+        "url": "https://www.google.com/maps/place/GameClub+Zeus/@42.4451909,59.639656,15z/data=!4m6!3m5!1s0x41dd91cd7ce6fd03:0x716ed6a30b4580f1!8m2!3d42.4451909!4d59.639656!16s%2Fg%2F11lhhl20sm?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=981fd863-861f-4659-8998-9ff8b10e5166"
+    },
+    {
+        "id": 12,
+        "name": "Game club LION",
+        "latitude": 42.445196,
+        "longitude": 59.6477204,
+        "phone_number": "+998913785055",
+        "url": "https://www.google.com/maps/place/Game+club+LION/@42.445196,59.6477204,16.05z/data=!4m6!3m5!1s0x41dd91df8e16dd37:0x5065b23f02082905!8m2!3d42.4436554!4d59.648142!16s%2Fg%2F11h_8psdkc?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=e6322918-aec7-46db-b3bc-3db982ae9e23"
+    },
+    {
+        "id": 13,
+        "name": "Next Pro",
+        "latitude": 42.4412055,
+        "longitude": 59.625849,
+        "phone_number": "+998934890202",
+        "url": "https://www.google.com/maps/place/Next+Pro/@42.4412055,59.625849,15z/data=!4m6!3m5!1s0x41dd91e999dedb7f:0x7ec71d68abe86d48!8m2!3d42.4412055!4d59.625849!16s%2Fg%2F11pl4jbpjj?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=c5a20a23-5b9c-4ab8-96cb-9919c9b718e4"
+    },
+    {
+        "id": 14,
+        "name": "Social Cyber Lounge",
+        "latitude": 42.4488549,
+        "longitude": 59.6281651,
+        "phone_number": "+998918004141",
+        "url": "https://www.google.com/maps/place/Social+Cyber+Lounge+%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D1%8B%D0%B9+%D0%BA%D0%BB%D1%83%D0%B1/@42.4488549,59.6281651,15z/data=!4m6!3m5!1s0x41dd9b006b8a9317:0x861c35b64672c4b4!8m2!3d42.4488549!4d59.6281651!16s%2Fg%2F11w584ls96?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=dbf34611-86e8-4504-ba1d-f6e14c1e50c1"
+    },
+    {
+        "id": 15,
+        "name": "Game club Razor",
+        "latitude": 42.4738114,
+        "longitude": 59.6054757,
+        "phone_number": "none",
+        "url": "https://www.google.com/maps/place/Game+club+Razor/@42.4738114,59.6054757,15z/data=!4m7!3m6!1s0x41dd9b058e6d3b4f:0xcba7c74010068da4!8m2!3d42.4738114!4d59.6169126!15sChVHYW1lIGNsdWIgUmF6b3IgTnVrdXOSAQ1jb21wdXRlcl9jbHViqgE-EAEyHxABIhvoLSbBpJ3SqxaHH8ySIj6bqnEwCPQ4JlKarZ0yGRACIhVnYW1lIGNsdWIgcmF6b3IgbnVrdXPgAQA!16s%2Fg%2F11tfp53mfp?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=824651e6-f522-4ef0-8291-d66af98d3e60"
+    },
+    {
+        "id": 16,
+        "name": "Next",
+        "latitude": 42.4432865,
+        "longitude": 59.6063823,
+        "phone_number": "+998934890202",
+        "url": "https://www.google.com/maps/place/Next/@42.4432865,59.6063823,15z/data=!4m7!3m6!1s0x41dd910002398f47:0x965c1735bfc85581!8m2!3d42.4432173!4d59.6245033!15sCgpOZXh0IE51a3VzIgOIAQGSAQ1jb21wdXRlcl9jbHViqgE9EAEqCCIEbmV4dCgNMh8QASIb2a7OhgunFoXgfWWmiQ8Cj8V3NOqnNp5zsTOhMg4QAiIKbmV4dCBudWt1c-ABAA!16s%2Fg%2F11x2y1gyfq?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=3fae345d-0191-40a9-9a31-3e760664a127"
+    },
+    {
+        "id": 17,
+        "name": "Orion",
+        "latitude": 42.4566797,
+        "longitude": 59.6069117,
+        "phone_number": "none",
+        "url": "https://www.google.com/maps/place/Orion/@42.4566797,59.6069117,15z/data=!4m6!3m5!1s0x41dd9b411b054c99:0x5a0a6eb9e3747f49!8m2!3d42.4566797!4d59.6183486!16s%2Fg%2F11sshmnsds?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=4668d25d-e9c7-410a-ab89-67d8bf34ac16"
+    },
+    {
+        "id": 18,
+        "name": "Kings game club",
+        "latitude": 42.447451,
+        "longitude": 59.6360637,
+        "phone_number": "+998902231480",
+        "url": "https://www.google.com/maps/place/Kings+game+club/@42.447451,59.6360637,15z/data=!4m6!3m5!1s0x41dd910036c52989:0x59f60aa59728d04f!8m2!3d42.447451!4d59.6360637!16s%2Fg%2F11xm2b7pjb?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=2ea516d2-2c85-434b-a841-79206022edff"
+    },
+    {
+        "id": 19,
+        "name": "Game zone Level UP",
+        "latitude": 42.4709215,
+        "longitude": 59.5806288,
+        "phone_number": "+998907001995",
+        "url": "https://www.google.com/maps/place/Game+zone+Level+UP/@42.4709215,59.5806288,16.24z/data=!4m6!3m5!1s0x41dd9b00730f34e1:0xdfda8e2999c38127!8m2!3d42.4724285!4d59.5830195!16s%2Fg%2F11lf95wq9h?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=3efde0be-e0f5-4c11-aa23-eefc5ee3c727"
+    },
+    {
+        "id": 20,
+        "name": "NKS Cyber Club",
+        "latitude": 42.4784203,
+        "longitude": 59.6145653,
+        "phone_number": "+998912726789",
+        "url": "https://www.google.com/maps/place/NKS+Cyber+Club/@42.4784203,59.6145653,15z/data=!4m6!3m5!1s0x41dd9b0007b210bb:0xe926cb1a6f7c43db!8m2!3d42.4784203!4d59.6145653!16s%2Fg%2F11w36n3fzw?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=8a775e00-3b9c-4a71-8633-44ff3673ff11"
+    },
+    {
+        "id": 21,
+        "name": "Game Club 21",
+        "latitude": 42.444514,
+        "longitude": 59.6246918,
+        "phone_number": "none",
+        "url": "https://www.google.com/maps/place/Game+Club+21/@42.444514,59.6246918,15z/data=!4m6!3m5!1s0x41dd91007b08c279:0x3bd5202812e51202!8m2!3d42.444514!4d59.6246918!16s%2Fg%2F11vr4p_ktt?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=d7d618c9-86b8-4e57-8828-2279df83e0cd"
+    },
+    {
+        "id": 22,
+        "name": "DarkNet Nukus",
+        "latitude": 42.446603,
+        "longitude": 59.6239826,
+        "phone_number": "+998883535522",
+        "url": "https://www.google.com/maps/place/DarkNet+Nukus/@42.446603,59.6239826,13.95z/data=!4m6!3m5!1s0x41dd9bf56e186a03:0xc1f1c80247c88406!8m2!3d42.4457756!4d59.6288794!16s%2Fg%2F11q4k5s3sh?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=3507b504-d6fa-4a89-a8b3-aa7f96503c2c"
+    },
+    {
+        "id": 23,
+        "name": "Club UNIVER",
+        "latitude": 42.4496121,
+        "longitude": 59.6249868,
+        "phone_number": "none",
+        "url": "https://www.google.com/maps/place/Club+UNIVER/@42.4496121,59.6249868,15z/data=!4m6!3m5!1s0x41dd9bf2fc172bcb:0x2c3b46c732320956!8m2!3d42.4496121!4d59.6249868!16s%2Fg%2F11tf6j_yvp?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=748c87be-17be-42c2-944b-ca67559ad5ef"
+    },
+    {
+        "id": 24,
+        "name": "N3XT INTERNET CLUB",
+        "latitude": 42.4497749,
+        "longitude": 59.6248449,
+        "phone_number": "+998937078800",
+        "url": "https://www.google.com/maps/place/N3XT+INTERNET+CLUB/@42.4497749,59.6248449,15z/data=!4m6!3m5!1s0x41dd9bbd16ad879b:0x48ff7ed6edf2cfc5!8m2!3d42.4497749!4d59.6248449!16s%2Fg%2F11q95h7t2k?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=a1ddf53b-7fc0-4d18-8538-a44836e8e3b0"
+    },
+    {
+        "id": 25,
+        "name": "Azgard",
+        "latitude": 42.4552851,
+        "longitude": 59.6099888,
+        "phone_number": "none",
+        "url": "https://www.google.com/maps/place/Azgard/@42.4552851,59.6099888,15z/data=!4m6!3m5!1s0x41dd9bff3b47d9a5:0xf1e522faa47b191a!8m2!3d42.4552851!4d59.6099888!16s%2Fg%2F11l5h3wrjn?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=6b95a2de-b159-4659-bd04-01d46e49cdce"
+    },
+    {
+        "id": 26,
+        "name": "BIG BOSS",
+        "latitude": 42.4456708,
+        "longitude": 59.6149448,
+        "phone_number": "+998333082626",
+        "url": "https://www.google.com/maps/place/BIG+BOSS/@42.4456708,59.6149448,15z/data=!4m6!3m5!1s0x41dd9b33b836463b:0x81ef659d72593a8e!8m2!3d42.4456708!4d59.6149448!16s%2Fg%2F11vkt3xyzx?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=7ec714fe-8e6c-4dd8-afe7-b2c4ec9dea54"
+    },
+    {
+        "id": 27,
+        "name": "Саманбай СITY game club",
+        "latitude": 42.4699167,
+        "longitude": 59.5578665,
+        "phone_number": "none",
+        "url": "https://www.google.com/maps/place/%D0%A1%D0%B0%D0%BC%D0%B0%D0%BD%D0%B1%D0%B0%D0%B9+%D0%A1ITY+game+club/@42.4699167,59.5578665,2144m/data=!3m1!1e3!4m6!3m5!1s0x41dd999707c02925:0xbd970859960359d7!8m2!3d42.4699156!4d59.5674425!16s%2Fg%2F11trq_3c30?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=37a6ff8d-2a6d-401b-b264-ee318a05f3d7"
+    },
+    {
+        "id": 28,
+        "name": "Black Cap",
+        "latitude": 42.461891,
+        "longitude": 59.6166312,
+        "phone_number": "none",
+        "url": "https://www.google.com/maps/place/Black+Cap/@42.461891,59.6166312,2144m/data=!3m1!1e3!4m6!3m5!1s0x41dd9b0013116a61:0xf188af7b462be3ab!8m2!3d42.461891!4d59.6166312!16s%2Fg%2F11vpddrbj5?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=5badfb47-b52f-4f48-be3a-5dfcbd0a3a60"
+    },
+    {
+        "id": 29,
+        "name": "Клуб Вулкан",
+        "latitude": 42.457066,
+        "longitude": 59.5996498,
+        "phone_number": "+998907343502",
+        "url": "https://www.google.com/maps/search/%D0%9A%D0%BB%D1%83%D0%B1+%D0%92%D1%83%D0%BB%D0%BA%D0%B0%D0%BD+Nukus/@42.457066,59.5996498,15z?entry=s&sa=X&ved=1t%3A199789"
+    },
+    {
+        "id": 30,
+        "name": "Game club Uventus",
+        "latitude": 42.4667943,
+        "longitude": 59.611388,
+        "phone_number": "none",
+        "url": "https://www.google.com/maps/place/Game+club+Uventus/@42.4667943,59.611388,2144m/data=!3m1!1e3!4m6!3m5!1s0x41dd9bee43f02bcd:0x83fbedec3af35766!8m2!3d42.4667943!4d59.611388!16s%2Fg%2F11lrljdw56?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=9ddf31c6-b6b4-4790-86d1-5e38d5bef1cf"
+    },
+    {
+        "id": 31,
+        "name": "Медет Компьютерный Клуб",
+        "latitude": 42.4414496,
+        "longitude": 59.607439,
+        "phone_number": "none",
+        "url": ""
+    },
+    {
+        "id": 32,
+        "name": "MEDET GAME CLUB",
+        "latitude": 42.4425799,
+        "longitude": 59.6077103,
+        "phone_number": "none",
+        "url": "https://www.google.com/maps/place/MEDET+GAME+CLUB/@42.4425799,59.6077103,4289m/data=!3m1!1e3!4m7!3m6!1s0x41dd910004652633:0xff0edd2ec26a95ca!8m2!3d42.4425312!4d59.6273438!15sChVNRURFVCBHQU1FIENMVUIgTnVrdXOSAQ1jb21wdXRlcl9jbHViqgE-EAEyHxABIhvWMMiSKSmCU0ZmGhOSys1ZwWwBLD2uahl0HHEyGRACIhVtZWRldCBnYW1lIGNsdWIgbnVrdXPgAQA!16s%2Fg%2F11vrb21z1q?entry=tts&g_ep=EgoyMDI1MDgxOC4wIPu8ASoASAFQAw%3D%3D&skid=10be618d-a145-4b83-a771-db225adc5859"
+    },
+    {
+        "id": 33,
+        "name": "Game On",
+        "latitude": 42.441248,
+        "longitude": 59.625505,
+        "phone_number": "none",
+        "url": ""
+    }
+]
